@@ -18,6 +18,7 @@ const PONTOS = [
   {
     nome: 'Prédio Azul',
     descricao: 'Bloco de salas de aula da Unidade de Tecnologia.',
+    imagemUrl: '/imagens/predio-azul.jpg',
     latitude: -20.354076,
     longitude: -40.299931,
     raioGeofence: 30,
@@ -26,6 +27,7 @@ const PONTOS = [
   {
     nome: 'Prédio Rosa',
     descricao: 'Bloco administrativo e de salas de aula.',
+    imagemUrl: '/imagens/predio-rosa.jpg',
     latitude: -20.353341,
     longitude: -40.298874,
     raioGeofence: 30,
@@ -34,6 +36,7 @@ const PONTOS = [
   {
     nome: 'Prédio Branco',
     descricao: 'Bloco de laboratórios.',
+    imagemUrl: '/imagens/predio-branco.jpg',
     latitude: -20.355325,
     longitude: -40.29916,
     raioGeofence: 30,
@@ -51,6 +54,7 @@ const PONTOS = [
   {
     nome: 'Bandeira do Brasil',
     descricao: 'Mastro da bandeira na praça central.',
+    imagemUrl: '/imagens/bandeira.jpg',
     latitude: -20.353889,
     longitude: -40.299111,
     raioGeofence: 20,
@@ -59,6 +63,7 @@ const PONTOS = [
   {
     nome: 'Capela UVV',
     descricao: 'Capela do campus universitário.',
+    imagemUrl: '/imagens/capela.jpg',
     latitude: -20.354384,
     longitude: -40.298516,
     raioGeofence: 25,
@@ -67,6 +72,7 @@ const PONTOS = [
   {
     nome: 'Entrada da UVV (Acesso ao Shopping)',
     descricao: 'Portaria de acesso ao shopping vizinho.',
+    imagemUrl: '/imagens/entrada.jpg',
     latitude: -20.352994,
     longitude: -40.298713,
     raioGeofence: 35,
@@ -75,14 +81,16 @@ const PONTOS = [
   {
     nome: 'Ginásio Poliesportivo',
     descricao: 'Quadra coberta e área esportiva.',
+    imagemUrl: '/imagens/ginasio.jpg',
     latitude: -20.354798,
     longitude: -40.299492,
-    raioGeofence: 40,
+    raioGeofence: 60,
     pontosRecompensa: 20,
   },
   {
     nome: 'Cineteatro',
     descricao: 'Cineteatro da universidade.',
+    imagemUrl: '/imagens/cineteatro.jpg',
     latitude: -20.353722,
     longitude: -40.300151,
     raioGeofence: 25,
@@ -91,6 +99,7 @@ const PONTOS = [
   {
     nome: 'Anfiteatro',
     descricao: 'Anfiteatro ao ar livre.',
+    imagemUrl: '/imagens/anfiteatro.jpg',
     latitude: -20.354923,
     longitude: -40.298633,
     raioGeofence: 25,
